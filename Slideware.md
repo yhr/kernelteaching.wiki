@@ -1,0 +1,9 @@
+You can build the slideware for the course yourself if you want from the .tex source files with the Makefile located in slideware/. The build result ends up in out/.
+
+Build dependencies you will need to install: LaTeX, Inkscape.
+
+If you'd like to avoid the trouble of building yourself, built presentations are available below:
+
+* [Introduction](https://drive.google.com/file/d/0B60z2Cn5EmKLMEVIM2JjWF92eUk/view?usp=sharing)
+* [Linux overview](https://drive.google.com/file/d/0B60z2Cn5EmKLUWlUMDNUaTd3Rnc/view?usp=sharing)
+* .. more will follow
