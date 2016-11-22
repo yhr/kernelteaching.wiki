@@ -6,4 +6,5 @@ If you'd like to avoid the trouble of building yourself, built presentations are
 
 * [Introduction](https://drive.google.com/file/d/0B60z2Cn5EmKLMEVIM2JjWF92eUk/view?usp=sharing)
 * [Linux overview](https://drive.google.com/file/d/0B60z2Cn5EmKLUWlUMDNUaTd3Rnc/view?usp=sharing)
+* [Kernel boot, machine descriptions and drivers](https://drive.google.com/file/d/0B60z2Cn5EmKLSU9NMFV6aUNkRkE/view?usp=sharing)
 * .. more will follow
