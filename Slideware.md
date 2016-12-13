@@ -8,4 +8,5 @@ If you'd like to avoid the trouble of building yourself, built presentations are
 * [Linux overview](https://drive.google.com/file/d/0B60z2Cn5EmKLUWlUMDNUaTd3Rnc/view?usp=sharing)
 * [Kernel boot, machine descriptions and drivers](https://drive.google.com/file/d/0B60z2Cn5EmKLSU9NMFV6aUNkRkE/view?usp=sharing)
 * [Memory management, Interrupts, Scheduling](https://drive.google.com/file/d/0B60z2Cn5EmKLSVl5SUdDNXN0b1E/view?usp=sharing)
+* [Debugging, Tracing, Crash dumps](https://drive.google.com/file/d/0B60z2Cn5EmKLR1hSbU1mVktPNjQ/view?usp=sharing)
 * .. more will follow
